@@ -1,0 +1,15 @@
+# Core
+python-dotenv>=1.0.0
+aiosqlite>=0.20.0
+
+# Broker connection (Windows only — see README)
+MetaTrader5>=5.0.45 ; sys_platform == "win32"
+
+# Telegram
+python-telegram-bot>=21.6
+
+# Dashboard
+rich>=13.7.0
+
+# Dev / optional
+ntplib>=0.4.0

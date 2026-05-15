@@ -1,0 +1,629 @@
+2026-05-14 22:31:40.408 INFO    trade      SIGNAL VALID_BUY gap=+52 min=43 lat=0ms fast=Exness slow=Lirunex
+2026-05-14 22:37:31.637 INFO    trade      SIGNAL VALID_SELL gap=+46 min=43 lat=0ms fast=Exness slow=Lirunex
+2026-05-14 22:42:01.915 INFO    trade      SIGNAL VALID_SELL gap=+47 min=43 lat=9ms fast=Exness slow=Lirunex
+2026-05-14 19:51:27.418 INFO    trade      SIGNAL VALID_BUY gap=+61 min=45 lat=0ms fast=FPMarketsSC slow=HFMarketsGlobal
+2026-05-14 19:51:27.536 INFO    trade      SIGNAL VALID_BUY gap=+94 min=45 lat=0ms fast=FPMarketsSC slow=HFMarketsGlobal
+2026-05-14 19:51:43.934 INFO    trade      SIGNAL VALID_BUY gap=+55 min=48 lat=0ms fast=FPMarketsSC slow=HFMarketsGlobal
+2026-05-14 19:51:44.536 INFO    trade      SIGNAL VALID_SELL gap=+102 min=48 lat=0ms fast=FPMarketsSC slow=HFMarketsGlobal
+2026-05-14 19:51:56.777 INFO    trade      SIGNAL VALID_BUY gap=+84 min=48 lat=0ms fast=FPMarketsSC slow=HFMarketsGlobal
+2026-05-14 19:52:29.667 INFO    trade      SIGNAL VALID_BUY gap=+70 min=48 lat=0ms fast=FPMarketsSC slow=HFMarketsGlobal
+2026-05-14 19:59:26.724 INFO    trade      SIGNAL VALID_SELL gap=+69 min=48 lat=0ms fast=FPMarketsSC slow=HFMarketsGlobal
+2026-05-14 20:01:03.780 INFO    trade      SIGNAL VALID_BUY gap=+107 min=48 lat=16ms fast=HFMarketsGlobal slow=FPMarketsSC
+2026-05-14 20:01:04.913 INFO    trade      SIGNAL VALID_SELL gap=+51 min=48 lat=16ms fast=HFMarketsGlobal slow=FPMarketsSC
+2026-05-14 20:02:45.997 INFO    trade      SIGNAL VALID_BUY gap=+62 min=48 lat=16ms fast=HFMarketsGlobal slow=FPMarketsSC
+2026-05-14 20:02:52.777 INFO    trade      SIGNAL VALID_BUY gap=+70 min=48 lat=16ms fast=HFMarketsGlobal slow=FPMarketsSC
+2026-05-14 20:03:13.516 INFO    trade      SIGNAL VALID_SELL gap=+81 min=48 lat=16ms fast=HFMarketsGlobal slow=FPMarketsSC
+2026-05-14 20:03:45.401 INFO    trade      SIGNAL VALID_SELL gap=+49 min=48 lat=16ms fast=HFMarketsGlobal slow=FPMarketsSC
+2026-05-14 20:03:45.426 INFO    trade      SIGNAL VALID_SELL gap=+91 min=48 lat=16ms fast=HFMarketsGlobal slow=FPMarketsSC
+2026-05-14 20:09:16.022 INFO    trade      SIGNAL VALID_BUY gap=+52 min=48 lat=78ms fast=HFMarketsGlobal slow=FPMarketsSC
+2026-05-14 20:09:50.523 INFO    trade      SIGNAL VALID_BUY gap=+66 min=45 lat=78ms fast=HFMarketsGlobal slow=FPMarketsSC
+2026-05-14 20:12:06.805 INFO    trade      SIGNAL VALID_SELL gap=+49 min=48 lat=49ms fast=HFMarketsGlobal slow=FPMarketsSC
+2026-05-14 20:14:35.665 INFO    trade      SIGNAL VALID_SELL gap=+55 min=48 lat=49ms fast=HFMarketsGlobal slow=FPMarketsSC
+2026-05-14 20:15:25.205 INFO    trade      SIGNAL VALID_SELL gap=+67 min=48 lat=100ms fast=HFMarketsGlobal slow=FPMarketsSC
+2026-05-14 20:16:10.385 INFO    trade      SIGNAL VALID_BUY gap=+54 min=48 lat=100ms fast=HFMarketsGlobal slow=FPMarketsSC
+2026-05-14 20:44:04.717 INFO    trade      SIGNAL VALID_SELL gap=+61 min=48 lat=0ms fast=FPMarketsSC slow=HFMarketsGlobal
+2026-05-14 20:50:43.865 INFO    trade      SIGNAL VALID_BUY gap=+67 min=48 lat=23ms fast=HFMarketsGlobal slow=FPMarketsSC
+2026-05-14 20:52:05.153 INFO    trade      SIGNAL VALID_SELL gap=+49 min=48 lat=23ms fast=HFMarketsGlobal slow=FPMarketsSC
+2026-05-14 20:52:38.341 INFO    trade      SIGNAL VALID_SELL gap=+52 min=48 lat=23ms fast=HFMarketsGlobal slow=FPMarketsSC
+2026-05-14 20:52:57.975 INFO    trade      SIGNAL VALID_BUY gap=+50 min=48 lat=169ms fast=HFMarketsGlobal slow=FPMarketsSC
+2026-05-14 20:54:23.281 INFO    trade      SIGNAL VALID_BUY gap=+81 min=48 lat=169ms fast=HFMarketsGlobal slow=FPMarketsSC
+2026-05-14 20:55:28.203 INFO    trade      SIGNAL VALID_BUY gap=+49 min=48 lat=169ms fast=HFMarketsGlobal slow=FPMarketsSC
+2026-05-14 21:08:04.457 INFO    trade      SIGNAL VALID_BUY gap=+62 min=48 lat=0ms fast=FPMarketsSC slow=HFMarketsGlobal
+2026-05-14 21:09:07.539 INFO    trade      SIGNAL VALID_BUY gap=+65 min=48 lat=0ms fast=FPMarketsSC slow=HFMarketsGlobal
+2026-05-14 21:20:09.784 INFO    trade      ENTRY HD_SELL_B edge=94.0pt cost=55.0pt need=85.0pt cost_usd=0.5500$ — awaiting confirmations
+2026-05-14 21:20:09.784 INFO    trade      SIGNAL VALID_SELL gap=+94 min=48 lat=0ms fast=FPMarketsSC slow=HFMarketsGlobal
+2026-05-14 21:20:09.855 INFO    trade      ORDER_RESULT broker=HFMarketsGlobal retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:09.855 WARNING trade      Leg FAILED on HFMarketsGlobal — retry 1/2 (side=SELL)
+2026-05-14 21:20:09.883 INFO    trade      ORDER_RESULT broker=HFMarketsGlobal retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:09.885 WARNING trade      Leg FAILED on HFMarketsGlobal — retry 2/2 (side=SELL)
+2026-05-14 21:20:09.896 INFO    trade      ORDER_RESULT broker=HFMarketsGlobal retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:09.896 ERROR   trade      ALL LEGS FAILED — clearing hedge state
+2026-05-14 21:20:09.959 INFO    trade      ORDER_RESULT broker=FPMarketsSC retcode=10009 ticket=#223822526 fill=0.00000 FAILED
+2026-05-14 21:20:22.374 INFO    trade      SIGNAL VALID_BUY gap=+49 min=48 lat=0ms fast=FPMarketsSC slow=HFMarketsGlobal
+2026-05-14 21:20:23.831 INFO    trade      SIGNAL VALID_BUY gap=+76 min=48 lat=0ms fast=FPMarketsSC slow=HFMarketsGlobal
+2026-05-14 21:20:24.191 INFO    trade      ENTRY HD_SELL_A edge=157.0pt cost=55.0pt need=85.0pt cost_usd=0.5500$ — awaiting confirmations
+2026-05-14 21:20:24.191 INFO    trade      SIGNAL VALID_BUY gap=+157 min=48 lat=0ms fast=FPMarketsSC slow=HFMarketsGlobal
+2026-05-14 21:20:24.344 INFO    trade      ORDER_RESULT broker=HFMarketsGlobal retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:24.344 WARNING trade      Leg FAILED on HFMarketsGlobal — retry 1/2 (side=BUY)
+2026-05-14 21:20:24.384 INFO    trade      ORDER_RESULT broker=HFMarketsGlobal retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:24.384 WARNING trade      Leg FAILED on HFMarketsGlobal — retry 2/2 (side=BUY)
+2026-05-14 21:20:24.434 INFO    trade      ORDER_RESULT broker=HFMarketsGlobal retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:24.436 ERROR   trade      ALL LEGS FAILED — clearing hedge state
+2026-05-14 21:20:24.595 INFO    trade      ENTRY HD_SELL_A edge=177.0pt cost=55.0pt need=85.0pt cost_usd=0.5500$ — awaiting confirmations
+2026-05-14 21:20:24.638 INFO    trade      ORDER_RESULT broker=HFMarketsGlobal retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:24.638 WARNING trade      Leg FAILED on HFMarketsGlobal — retry 1/2 (side=BUY)
+2026-05-14 21:20:24.706 INFO    trade      ORDER_RESULT broker=HFMarketsGlobal retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:24.706 WARNING trade      Leg FAILED on HFMarketsGlobal — retry 2/2 (side=BUY)
+2026-05-14 21:20:24.706 INFO    trade      ORDER_RESULT broker=HFMarketsGlobal retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:24.706 ERROR   trade      ALL LEGS FAILED — clearing hedge state
+2026-05-14 21:20:24.850 INFO    trade      ENTRY HD_SELL_A edge=180.0pt cost=55.0pt need=85.0pt cost_usd=0.5500$ — awaiting confirmations
+2026-05-14 21:20:24.888 INFO    trade      ORDER_RESULT broker=HFMarketsGlobal retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:24.888 WARNING trade      Leg FAILED on HFMarketsGlobal — retry 1/2 (side=BUY)
+2026-05-14 21:20:24.898 INFO    trade      ORDER_RESULT broker=HFMarketsGlobal retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:24.898 WARNING trade      Leg FAILED on HFMarketsGlobal — retry 2/2 (side=BUY)
+2026-05-14 21:20:24.909 INFO    trade      ORDER_RESULT broker=HFMarketsGlobal retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:24.909 ERROR   trade      ALL LEGS FAILED — clearing hedge state
+2026-05-14 21:20:24.940 INFO    trade      ENTRY HD_SELL_A edge=181.0pt cost=55.0pt need=85.0pt cost_usd=0.5500$ — awaiting confirmations
+2026-05-14 21:20:24.970 INFO    trade      ORDER_RESULT broker=HFMarketsGlobal retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:24.970 WARNING trade      Leg FAILED on HFMarketsGlobal — retry 1/2 (side=BUY)
+2026-05-14 21:20:25.036 INFO    trade      ORDER_RESULT broker=HFMarketsGlobal retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:25.036 WARNING trade      Leg FAILED on HFMarketsGlobal — retry 2/2 (side=BUY)
+2026-05-14 21:20:25.119 INFO    trade      ORDER_RESULT broker=HFMarketsGlobal retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:25.122 ERROR   trade      ALL LEGS FAILED — clearing hedge state
+2026-05-14 21:20:25.279 INFO    trade      ENTRY HD_SELL_A edge=183.0pt cost=55.0pt need=85.0pt cost_usd=0.5500$ — awaiting confirmations
+2026-05-14 21:20:25.518 INFO    trade      ORDER_RESULT broker=HFMarketsGlobal retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:25.518 WARNING trade      Leg FAILED on HFMarketsGlobal — retry 1/2 (side=BUY)
+2026-05-14 21:20:25.540 INFO    trade      ORDER_RESULT broker=HFMarketsGlobal retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:25.540 WARNING trade      Leg FAILED on HFMarketsGlobal — retry 2/2 (side=BUY)
+2026-05-14 21:20:25.568 INFO    trade      ORDER_RESULT broker=HFMarketsGlobal retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:25.568 ERROR   trade      ALL LEGS FAILED — clearing hedge state
+2026-05-14 21:20:25.648 INFO    trade      ENTRY HD_SELL_A edge=182.0pt cost=55.0pt need=85.0pt cost_usd=0.5500$ — awaiting confirmations
+2026-05-14 21:20:25.671 INFO    trade      ORDER_RESULT broker=HFMarketsGlobal retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:25.671 WARNING trade      Leg FAILED on HFMarketsGlobal — retry 1/2 (side=BUY)
+2026-05-14 21:20:25.681 INFO    trade      ORDER_RESULT broker=HFMarketsGlobal retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:25.681 WARNING trade      Leg FAILED on HFMarketsGlobal — retry 2/2 (side=BUY)
+2026-05-14 21:20:25.696 INFO    trade      ORDER_RESULT broker=HFMarketsGlobal retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:25.696 ERROR   trade      ALL LEGS FAILED — clearing hedge state
+2026-05-14 21:20:26.221 INFO    trade      ENTRY HD_SELL_A edge=175.0pt cost=55.0pt need=85.0pt cost_usd=0.5500$ — awaiting confirmations
+2026-05-14 21:20:26.425 INFO    trade      ORDER_RESULT broker=HFMarketsGlobal retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:26.425 WARNING trade      Leg FAILED on HFMarketsGlobal — retry 1/2 (side=BUY)
+2026-05-14 21:20:26.572 INFO    trade      ORDER_RESULT broker=HFMarketsGlobal retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:26.572 WARNING trade      Leg FAILED on HFMarketsGlobal — retry 2/2 (side=BUY)
+2026-05-14 21:20:26.615 INFO    trade      ORDER_RESULT broker=HFMarketsGlobal retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:26.615 ERROR   trade      ALL LEGS FAILED — clearing hedge state
+2026-05-14 21:20:27.104 INFO    trade      ENTRY HD_SELL_A edge=169.0pt cost=55.0pt need=85.0pt cost_usd=0.5500$ — awaiting confirmations
+2026-05-14 21:20:27.116 INFO    trade      ORDER_RESULT broker=FPMarketsSC retcode=10009 ticket=#223822583 fill=0.00000 FAILED
+2026-05-14 21:20:27.117 WARNING trade      Leg FAILED on FPMarketsSC — retry 1/2 (side=SELL)
+2026-05-14 21:20:27.130 INFO    trade      ORDER_RESULT broker=HFMarketsGlobal retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:27.130 WARNING trade      Leg FAILED on HFMarketsGlobal — retry 1/2 (side=BUY)
+2026-05-14 21:20:27.165 INFO    trade      ORDER_RESULT broker=HFMarketsGlobal retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:27.165 WARNING trade      Leg FAILED on HFMarketsGlobal — retry 2/2 (side=BUY)
+2026-05-14 21:20:27.706 INFO    trade      ORDER_RESULT broker=HFMarketsGlobal retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:27.706 ERROR   trade      ALL LEGS FAILED — clearing hedge state
+2026-05-14 21:20:27.793 INFO    trade      ENTRY HD_SELL_A edge=165.0pt cost=55.0pt need=85.0pt cost_usd=0.5500$ — awaiting confirmations
+2026-05-14 21:20:28.233 INFO    trade      ORDER_RESULT broker=HFMarketsGlobal retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:28.233 WARNING trade      Leg FAILED on HFMarketsGlobal — retry 1/2 (side=BUY)
+2026-05-14 21:20:28.285 INFO    trade      ORDER_RESULT broker=HFMarketsGlobal retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:28.286 WARNING trade      Leg FAILED on HFMarketsGlobal — retry 2/2 (side=BUY)
+2026-05-14 21:20:28.522 INFO    trade      ORDER_RESULT broker=HFMarketsGlobal retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:28.522 ERROR   trade      ALL LEGS FAILED — clearing hedge state
+2026-05-14 21:20:28.522 INFO    trade      ENTRY HD_SELL_A edge=168.0pt cost=55.0pt need=85.0pt cost_usd=0.5500$ — awaiting confirmations
+2026-05-14 21:20:28.573 INFO    trade      ORDER_RESULT broker=HFMarketsGlobal retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:28.573 WARNING trade      Leg FAILED on HFMarketsGlobal — retry 1/2 (side=BUY)
+2026-05-14 21:20:28.616 INFO    trade      ORDER_RESULT broker=HFMarketsGlobal retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:28.617 WARNING trade      Leg FAILED on HFMarketsGlobal — retry 2/2 (side=BUY)
+2026-05-14 21:20:28.637 INFO    trade      ORDER_RESULT broker=HFMarketsGlobal retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:28.637 ERROR   trade      ALL LEGS FAILED — clearing hedge state
+2026-05-14 21:20:28.680 INFO    trade      ENTRY HD_SELL_A edge=173.0pt cost=55.0pt need=85.0pt cost_usd=0.5500$ — awaiting confirmations
+2026-05-14 21:20:28.687 INFO    trade      ORDER_RESULT broker=HFMarketsGlobal retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:28.687 WARNING trade      Leg FAILED on HFMarketsGlobal — retry 1/2 (side=BUY)
+2026-05-14 21:20:28.696 INFO    trade      ORDER_RESULT broker=HFMarketsGlobal retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:28.696 WARNING trade      Leg FAILED on HFMarketsGlobal — retry 2/2 (side=BUY)
+2026-05-14 21:20:28.700 INFO    trade      ORDER_RESULT broker=HFMarketsGlobal retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:28.701 ERROR   trade      ALL LEGS FAILED — clearing hedge state
+2026-05-14 21:20:28.966 INFO    trade      ORDER_RESULT broker=FPMarketsSC retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:29.106 INFO    trade      ENTRY HD_SELL_A edge=174.0pt cost=55.0pt need=85.0pt cost_usd=0.5500$ — awaiting confirmations
+2026-05-14 21:20:29.113 INFO    trade      ORDER_RESULT broker=HFMarketsGlobal retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:29.113 WARNING trade      Leg FAILED on HFMarketsGlobal — retry 1/2 (side=BUY)
+2026-05-14 21:20:29.121 INFO    trade      ORDER_RESULT broker=HFMarketsGlobal retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:29.121 WARNING trade      Leg FAILED on HFMarketsGlobal — retry 2/2 (side=BUY)
+2026-05-14 21:20:29.126 INFO    trade      ORDER_RESULT broker=HFMarketsGlobal retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:29.127 ERROR   trade      ALL LEGS FAILED — clearing hedge state
+2026-05-14 21:20:29.358 INFO    trade      ORDER_RESULT broker=FPMarketsSC retcode=10009 ticket=#223822584 fill=0.00000 FAILED
+2026-05-14 21:20:29.716 INFO    trade      ORDER_RESULT broker=FPMarketsSC retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:29.726 INFO    trade      ORDER_RESULT broker=FPMarketsSC retcode=10009 ticket=#223822585 fill=0.00000 FAILED
+2026-05-14 21:20:29.729 INFO    trade      ORDER_RESULT broker=FPMarketsSC retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:29.730 INFO    trade      ORDER_RESULT broker=FPMarketsSC retcode=10009 ticket=#223822587 fill=0.00000 FAILED
+2026-05-14 21:20:29.731 INFO    trade      ORDER_RESULT broker=FPMarketsSC retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:29.731 INFO    trade      ORDER_RESULT broker=FPMarketsSC retcode=10009 ticket=#223822589 fill=0.00000 FAILED
+2026-05-14 21:20:29.735 INFO    trade      ORDER_RESULT broker=FPMarketsSC retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:29.735 INFO    trade      ORDER_RESULT broker=FPMarketsSC retcode=10009 ticket=#223822591 fill=0.00000 FAILED
+2026-05-14 21:20:29.735 INFO    trade      ORDER_RESULT broker=FPMarketsSC retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:29.735 INFO    trade      ORDER_RESULT broker=FPMarketsSC retcode=10009 ticket=#223822594 fill=0.00000 FAILED
+2026-05-14 21:20:29.762 INFO    trade      ORDER_RESULT broker=FPMarketsSC retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:29.762 INFO    trade      ORDER_RESULT broker=FPMarketsSC retcode=10009 ticket=#223822595 fill=0.00000 FAILED
+2026-05-14 21:20:29.762 INFO    trade      ORDER_RESULT broker=FPMarketsSC retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:29.775 INFO    trade      ORDER_RESULT broker=FPMarketsSC retcode=10009 ticket=#223822597 fill=0.00000 FAILED
+2026-05-14 21:20:29.784 INFO    trade      ORDER_RESULT broker=FPMarketsSC retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:29.784 INFO    trade      ORDER_RESULT broker=FPMarketsSC retcode=10009 ticket=#223822598 fill=0.00000 FAILED
+2026-05-14 21:20:29.788 INFO    trade      ORDER_RESULT broker=FPMarketsSC retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:29.790 INFO    trade      ORDER_RESULT broker=FPMarketsSC retcode=10009 ticket=#223822600 fill=0.00000 FAILED
+2026-05-14 21:20:29.793 INFO    trade      ORDER_RESULT broker=FPMarketsSC retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:29.794 INFO    trade      ORDER_RESULT broker=FPMarketsSC retcode=10009 ticket=#223822601 fill=0.00000 FAILED
+2026-05-14 21:20:29.798 INFO    trade      ORDER_RESULT broker=FPMarketsSC retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:29.798 INFO    trade      ORDER_RESULT broker=FPMarketsSC retcode=10009 ticket=#223822602 fill=0.00000 FAILED
+2026-05-14 21:20:29.809 INFO    trade      ORDER_RESULT broker=FPMarketsSC retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:29.813 INFO    trade      ENTRY HD_SELL_A edge=173.0pt cost=55.0pt need=85.0pt cost_usd=0.5500$ — awaiting confirmations
+2026-05-14 21:20:29.813 INFO    trade      SIGNAL VALID_BUY gap=+173 min=48 lat=0ms fast=FPMarketsSC slow=HFMarketsGlobal
+2026-05-14 21:20:29.819 INFO    trade      ORDER_RESULT broker=HFMarketsGlobal retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:29.820 WARNING trade      Leg FAILED on HFMarketsGlobal — retry 1/2 (side=BUY)
+2026-05-14 21:20:29.826 INFO    trade      ORDER_RESULT broker=HFMarketsGlobal retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:29.826 WARNING trade      Leg FAILED on HFMarketsGlobal — retry 2/2 (side=BUY)
+2026-05-14 21:20:29.827 INFO    trade      ORDER_RESULT broker=HFMarketsGlobal retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:29.827 ERROR   trade      ALL LEGS FAILED — clearing hedge state
+2026-05-14 21:20:30.257 INFO    trade      ENTRY HD_SELL_A edge=174.0pt cost=55.0pt need=85.0pt cost_usd=0.5500$ — awaiting confirmations
+2026-05-14 21:20:30.265 INFO    trade      ORDER_RESULT broker=HFMarketsGlobal retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:30.265 WARNING trade      Leg FAILED on HFMarketsGlobal — retry 1/2 (side=BUY)
+2026-05-14 21:20:30.281 INFO    trade      ORDER_RESULT broker=HFMarketsGlobal retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:30.281 WARNING trade      Leg FAILED on HFMarketsGlobal — retry 2/2 (side=BUY)
+2026-05-14 21:20:30.304 INFO    trade      ORDER_RESULT broker=HFMarketsGlobal retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:30.304 ERROR   trade      ALL LEGS FAILED — clearing hedge state
+2026-05-14 21:20:30.661 INFO    trade      ORDER_RESULT broker=FPMarketsSC retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:30.665 INFO    trade      ORDER_RESULT broker=FPMarketsSC retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:31.285 INFO    trade      ENTRY HD_SELL_A edge=171.0pt cost=55.0pt need=85.0pt cost_usd=0.5500$ — awaiting confirmations
+2026-05-14 21:20:31.333 INFO    trade      ORDER_RESULT broker=HFMarketsGlobal retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:31.333 WARNING trade      Leg FAILED on HFMarketsGlobal — retry 1/2 (side=BUY)
+2026-05-14 21:20:31.377 INFO    trade      ORDER_RESULT broker=HFMarketsGlobal retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:31.377 WARNING trade      Leg FAILED on HFMarketsGlobal — retry 2/2 (side=BUY)
+2026-05-14 21:20:31.439 INFO    trade      ORDER_RESULT broker=HFMarketsGlobal retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:31.439 ERROR   trade      ALL LEGS FAILED — clearing hedge state
+2026-05-14 21:20:31.787 INFO    trade      ORDER_RESULT broker=FPMarketsSC retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:34.778 INFO    trade      ENTRY HD_SELL_A edge=176.0pt cost=55.0pt need=85.0pt cost_usd=0.5500$ — awaiting confirmations
+2026-05-14 21:20:35.228 INFO    trade      SIGNAL VALID_BUY gap=+177 min=48 lat=0ms fast=FPMarketsSC slow=HFMarketsGlobal
+2026-05-14 21:20:35.285 INFO    trade      ORDER_RESULT broker=HFMarketsGlobal retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:35.285 WARNING trade      Leg FAILED on HFMarketsGlobal — retry 1/2 (side=BUY)
+2026-05-14 21:20:35.731 INFO    trade      ORDER_RESULT broker=HFMarketsGlobal retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:35.731 WARNING trade      Leg FAILED on HFMarketsGlobal — retry 2/2 (side=BUY)
+2026-05-14 21:20:35.773 INFO    trade      ORDER_RESULT broker=HFMarketsGlobal retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:35.773 ERROR   trade      ALL LEGS FAILED — clearing hedge state
+2026-05-14 21:20:35.924 INFO    trade      ENTRY HD_SELL_A edge=186.0pt cost=55.0pt need=85.0pt cost_usd=0.5500$ — awaiting confirmations
+2026-05-14 21:20:36.500 INFO    trade      ORDER_RESULT broker=HFMarketsGlobal retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:36.500 WARNING trade      Leg FAILED on HFMarketsGlobal — retry 1/2 (side=BUY)
+2026-05-14 21:20:36.507 INFO    trade      ORDER_RESULT broker=FPMarketsSC retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:36.507 WARNING trade      Leg FAILED on FPMarketsSC — retry 1/2 (side=SELL)
+2026-05-14 21:20:36.509 INFO    trade      ORDER_RESULT broker=FPMarketsSC retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:36.509 WARNING trade      Leg FAILED on FPMarketsSC — retry 2/2 (side=SELL)
+2026-05-14 21:20:36.512 INFO    trade      ORDER_RESULT broker=HFMarketsGlobal retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:36.512 WARNING trade      Leg FAILED on HFMarketsGlobal — retry 2/2 (side=BUY)
+2026-05-14 21:20:36.528 INFO    trade      ORDER_RESULT broker=HFMarketsGlobal retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:36.528 ERROR   trade      ALL LEGS FAILED — clearing hedge state
+2026-05-14 21:20:37.308 INFO    trade      ENTRY HD_SELL_A edge=188.0pt cost=55.0pt need=85.0pt cost_usd=0.5500$ — awaiting confirmations
+2026-05-14 21:20:37.514 INFO    trade      ORDER_RESULT broker=FPMarketsSC retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:37.514 WARNING trade      Leg FAILED on FPMarketsSC — retry 1/2 (side=SELL)
+2026-05-14 21:20:37.515 INFO    trade      ORDER_RESULT broker=FPMarketsSC retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:37.515 WARNING trade      Leg FAILED on FPMarketsSC — retry 2/2 (side=SELL)
+2026-05-14 21:20:37.521 INFO    trade      ORDER_RESULT broker=HFMarketsGlobal retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:37.521 WARNING trade      Leg FAILED on HFMarketsGlobal — retry 1/2 (side=BUY)
+2026-05-14 21:20:37.533 INFO    trade      ORDER_RESULT broker=HFMarketsGlobal retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:37.533 WARNING trade      Leg FAILED on HFMarketsGlobal — retry 2/2 (side=BUY)
+2026-05-14 21:20:37.539 INFO    trade      ORDER_RESULT broker=HFMarketsGlobal retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:37.540 ERROR   trade      ALL LEGS FAILED — clearing hedge state
+2026-05-14 21:20:38.307 INFO    trade      ORDER_RESULT broker=FPMarketsSC retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:38.308 INFO    trade      ORDER_RESULT broker=FPMarketsSC retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:38.309 INFO    trade      ORDER_RESULT broker=FPMarketsSC retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:39.162 INFO    trade      ENTRY HD_SELL_A edge=187.0pt cost=55.0pt need=85.0pt cost_usd=0.5500$ — awaiting confirmations
+2026-05-14 21:20:39.183 INFO    trade      ORDER_RESULT broker=HFMarketsGlobal retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:39.183 WARNING trade      Leg FAILED on HFMarketsGlobal — retry 1/2 (side=BUY)
+2026-05-14 21:20:39.216 INFO    trade      ORDER_RESULT broker=HFMarketsGlobal retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:39.216 WARNING trade      Leg FAILED on HFMarketsGlobal — retry 2/2 (side=BUY)
+2026-05-14 21:20:39.226 INFO    trade      ORDER_RESULT broker=HFMarketsGlobal retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:39.226 ERROR   trade      ALL LEGS FAILED — clearing hedge state
+2026-05-14 21:20:39.338 INFO    trade      ORDER_RESULT broker=FPMarketsSC retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:39.444 INFO    trade      ENTRY HD_SELL_A edge=188.0pt cost=55.0pt need=85.0pt cost_usd=0.5500$ — awaiting confirmations
+2026-05-14 21:20:39.449 INFO    trade      ORDER_RESULT broker=HFMarketsGlobal retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:39.449 WARNING trade      Leg FAILED on HFMarketsGlobal — retry 1/2 (side=BUY)
+2026-05-14 21:20:39.456 INFO    trade      ORDER_RESULT broker=HFMarketsGlobal retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:39.456 WARNING trade      Leg FAILED on HFMarketsGlobal — retry 2/2 (side=BUY)
+2026-05-14 21:20:39.466 INFO    trade      ORDER_RESULT broker=HFMarketsGlobal retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:39.466 ERROR   trade      ALL LEGS FAILED — clearing hedge state
+2026-05-14 21:20:40.326 INFO    trade      ORDER_RESULT broker=FPMarketsSC retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:41.200 INFO    trade      ENTRY HD_SELL_A edge=164.0pt cost=55.0pt need=85.0pt cost_usd=0.5500$ — awaiting confirmations
+2026-05-14 21:20:41.217 INFO    trade      SIGNAL VALID_BUY gap=+164 min=48 lat=0ms fast=FPMarketsSC slow=HFMarketsGlobal
+2026-05-14 21:20:41.256 INFO    trade      ORDER_RESULT broker=HFMarketsGlobal retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:41.256 WARNING trade      Leg FAILED on HFMarketsGlobal — retry 1/2 (side=BUY)
+2026-05-14 21:20:41.496 INFO    trade      ORDER_RESULT broker=FPMarketsSC retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:41.510 WARNING trade      Leg FAILED on FPMarketsSC — retry 1/2 (side=SELL)
+2026-05-14 21:20:41.567 INFO    trade      ORDER_RESULT broker=HFMarketsGlobal retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:41.567 WARNING trade      Leg FAILED on HFMarketsGlobal — retry 2/2 (side=BUY)
+2026-05-14 21:20:41.567 INFO    trade      ORDER_RESULT broker=HFMarketsGlobal retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:41.567 ERROR   trade      ALL LEGS FAILED — clearing hedge state
+2026-05-14 21:20:41.582 INFO    trade      ENTRY HD_SELL_A edge=117.0pt cost=55.0pt need=85.0pt cost_usd=0.5500$ — awaiting confirmations
+2026-05-14 21:20:41.684 INFO    trade      ORDER_RESULT broker=HFMarketsGlobal retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:41.684 WARNING trade      Leg FAILED on HFMarketsGlobal — retry 1/2 (side=BUY)
+2026-05-14 21:20:41.713 INFO    trade      ORDER_RESULT broker=HFMarketsGlobal retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:41.713 WARNING trade      Leg FAILED on HFMarketsGlobal — retry 2/2 (side=BUY)
+2026-05-14 21:20:41.720 INFO    trade      ORDER_RESULT broker=HFMarketsGlobal retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:41.720 ERROR   trade      ALL LEGS FAILED — clearing hedge state
+2026-05-14 21:20:42.183 INFO    trade      ENTRY HD_SELL_A edge=112.0pt cost=55.0pt need=85.0pt cost_usd=0.5500$ — awaiting confirmations
+2026-05-14 21:20:42.268 INFO    trade      ORDER_RESULT broker=HFMarketsGlobal retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:42.268 WARNING trade      Leg FAILED on HFMarketsGlobal — retry 1/2 (side=BUY)
+2026-05-14 21:20:42.271 INFO    trade      ORDER_RESULT broker=HFMarketsGlobal retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:42.271 WARNING trade      Leg FAILED on HFMarketsGlobal — retry 2/2 (side=BUY)
+2026-05-14 21:20:42.363 INFO    trade      ORDER_RESULT broker=HFMarketsGlobal retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:42.363 ERROR   trade      ALL LEGS FAILED — clearing hedge state
+2026-05-14 21:20:42.852 INFO    trade      ENTRY HD_SELL_A edge=113.0pt cost=55.0pt need=85.0pt cost_usd=0.5500$ — awaiting confirmations
+2026-05-14 21:20:42.889 INFO    trade      ORDER_RESULT broker=FPMarketsSC retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:42.889 WARNING trade      Leg FAILED on FPMarketsSC — retry 1/2 (side=SELL)
+2026-05-14 21:20:42.889 INFO    trade      ORDER_RESULT broker=FPMarketsSC retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:42.889 WARNING trade      Leg FAILED on FPMarketsSC — retry 2/2 (side=SELL)
+2026-05-14 21:20:42.989 INFO    trade      ORDER_RESULT broker=FPMarketsSC retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:42.989 ERROR   trade      ALL LEGS FAILED — clearing hedge state
+2026-05-14 21:20:43.007 INFO    trade      ORDER_RESULT broker=HFMarketsGlobal retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:43.142 INFO    trade      ENTRY HD_SELL_A edge=118.0pt cost=55.0pt need=85.0pt cost_usd=0.5500$ — awaiting confirmations
+2026-05-14 21:20:43.349 INFO    trade      ORDER_RESULT broker=HFMarketsGlobal retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:43.352 WARNING trade      Leg FAILED on HFMarketsGlobal — retry 1/2 (side=BUY)
+2026-05-14 21:20:43.540 INFO    trade      ORDER_RESULT broker=HFMarketsGlobal retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:43.540 WARNING trade      Leg FAILED on HFMarketsGlobal — retry 2/2 (side=BUY)
+2026-05-14 21:20:43.651 INFO    trade      ORDER_RESULT broker=HFMarketsGlobal retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:43.652 ERROR   trade      ALL LEGS FAILED — clearing hedge state
+2026-05-14 21:20:44.106 INFO    trade      ORDER_RESULT broker=FPMarketsSC retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:44.106 INFO    trade      ORDER_RESULT broker=FPMarketsSC retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:44.106 INFO    trade      ORDER_RESULT broker=FPMarketsSC retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:44.106 INFO    trade      ORDER_RESULT broker=FPMarketsSC retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:44.260 INFO    trade      ENTRY HD_SELL_A edge=96.0pt cost=55.0pt need=85.0pt cost_usd=0.5500$ — awaiting confirmations
+2026-05-14 21:20:44.278 INFO    trade      ORDER_RESULT broker=HFMarketsGlobal retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:44.278 WARNING trade      Leg FAILED on HFMarketsGlobal — retry 1/2 (side=BUY)
+2026-05-14 21:20:44.665 INFO    trade      ORDER_RESULT broker=HFMarketsGlobal retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:44.665 WARNING trade      Leg FAILED on HFMarketsGlobal — retry 2/2 (side=BUY)
+2026-05-14 21:20:44.737 INFO    trade      ORDER_RESULT broker=HFMarketsGlobal retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:44.737 ERROR   trade      ALL LEGS FAILED — clearing hedge state
+2026-05-14 21:20:44.810 INFO    trade      ENTRY HD_SELL_A edge=165.0pt cost=55.0pt need=85.0pt cost_usd=0.5500$ — awaiting confirmations
+2026-05-14 21:20:44.824 INFO    trade      ORDER_RESULT broker=HFMarketsGlobal retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:44.825 WARNING trade      Leg FAILED on HFMarketsGlobal — retry 1/2 (side=BUY)
+2026-05-14 21:20:44.828 INFO    trade      ORDER_RESULT broker=HFMarketsGlobal retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:44.828 WARNING trade      Leg FAILED on HFMarketsGlobal — retry 2/2 (side=BUY)
+2026-05-14 21:20:44.860 INFO    trade      ORDER_RESULT broker=HFMarketsGlobal retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:44.860 ERROR   trade      ALL LEGS FAILED — clearing hedge state
+2026-05-14 21:20:44.905 INFO    trade      ENTRY HD_SELL_A edge=162.0pt cost=55.0pt need=85.0pt cost_usd=0.5500$ — awaiting confirmations
+2026-05-14 21:20:45.036 INFO    trade      ORDER_RESULT broker=HFMarketsGlobal retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:45.036 WARNING trade      Leg FAILED on HFMarketsGlobal — retry 1/2 (side=BUY)
+2026-05-14 21:20:45.218 INFO    trade      ORDER_RESULT broker=HFMarketsGlobal retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:45.218 WARNING trade      Leg FAILED on HFMarketsGlobal — retry 2/2 (side=BUY)
+2026-05-14 21:20:45.279 INFO    trade      ORDER_RESULT broker=FPMarketsSC retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:45.279 WARNING trade      Leg FAILED on FPMarketsSC — retry 1/2 (side=SELL)
+2026-05-14 21:20:45.307 INFO    trade      ORDER_RESULT broker=FPMarketsSC retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:45.307 WARNING trade      Leg FAILED on FPMarketsSC — retry 2/2 (side=SELL)
+2026-05-14 21:20:45.316 INFO    trade      ORDER_RESULT broker=FPMarketsSC retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:45.316 ERROR   trade      ALL LEGS FAILED — clearing hedge state
+2026-05-14 21:20:45.316 INFO    trade      ORDER_RESULT broker=HFMarketsGlobal retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:45.316 INFO    trade      ENTRY HD_SELL_A edge=161.0pt cost=55.0pt need=85.0pt cost_usd=0.5500$ — awaiting confirmations
+2026-05-14 21:20:45.357 INFO    trade      ORDER_RESULT broker=HFMarketsGlobal retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:45.357 WARNING trade      Leg FAILED on HFMarketsGlobal — retry 1/2 (side=BUY)
+2026-05-14 21:20:45.454 INFO    trade      ORDER_RESULT broker=HFMarketsGlobal retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:45.454 WARNING trade      Leg FAILED on HFMarketsGlobal — retry 2/2 (side=BUY)
+2026-05-14 21:20:45.496 INFO    trade      ORDER_RESULT broker=HFMarketsGlobal retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:45.496 ERROR   trade      ALL LEGS FAILED — clearing hedge state
+2026-05-14 21:20:45.529 INFO    trade      ENTRY HD_SELL_A edge=159.0pt cost=55.0pt need=85.0pt cost_usd=0.5500$ — awaiting confirmations
+2026-05-14 21:20:45.529 INFO    trade      ORDER_RESULT broker=HFMarketsGlobal retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:45.529 WARNING trade      Leg FAILED on HFMarketsGlobal — retry 1/2 (side=BUY)
+2026-05-14 21:20:45.558 INFO    trade      ORDER_RESULT broker=HFMarketsGlobal retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:45.558 WARNING trade      Leg FAILED on HFMarketsGlobal — retry 2/2 (side=BUY)
+2026-05-14 21:20:45.567 INFO    trade      ORDER_RESULT broker=HFMarketsGlobal retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:45.567 ERROR   trade      ALL LEGS FAILED — clearing hedge state
+2026-05-14 21:20:45.903 INFO    trade      ENTRY HD_SELL_A edge=158.0pt cost=55.0pt need=85.0pt cost_usd=0.5500$ — awaiting confirmations
+2026-05-14 21:20:46.056 INFO    trade      ORDER_RESULT broker=HFMarketsGlobal retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:46.056 WARNING trade      Leg FAILED on HFMarketsGlobal — retry 1/2 (side=BUY)
+2026-05-14 21:20:46.363 INFO    trade      ORDER_RESULT broker=HFMarketsGlobal retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:46.363 WARNING trade      Leg FAILED on HFMarketsGlobal — retry 2/2 (side=BUY)
+2026-05-14 21:20:46.363 INFO    trade      SIGNAL VALID_BUY gap=+160 min=48 lat=0ms fast=FPMarketsSC slow=HFMarketsGlobal
+2026-05-14 21:20:46.367 INFO    trade      ORDER_RESULT broker=FPMarketsSC retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:46.368 WARNING trade      Leg FAILED on FPMarketsSC — retry 1/2 (side=SELL)
+2026-05-14 21:20:46.369 INFO    trade      ORDER_RESULT broker=FPMarketsSC retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:46.369 WARNING trade      Leg FAILED on FPMarketsSC — retry 2/2 (side=SELL)
+2026-05-14 21:20:46.372 INFO    trade      ORDER_RESULT broker=FPMarketsSC retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:46.372 ERROR   trade      ALL LEGS FAILED — clearing hedge state
+2026-05-14 21:20:46.372 INFO    trade      ORDER_RESULT broker=FPMarketsSC retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:46.372 INFO    trade      ORDER_RESULT broker=FPMarketsSC retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:46.372 INFO    trade      ORDER_RESULT broker=HFMarketsGlobal retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:46.653 INFO    trade      ENTRY HD_SELL_A edge=161.0pt cost=55.0pt need=85.0pt cost_usd=0.5500$ — awaiting confirmations
+2026-05-14 21:20:46.662 INFO    trade      ORDER_RESULT broker=HFMarketsGlobal retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:46.662 WARNING trade      Leg FAILED on HFMarketsGlobal — retry 1/2 (side=BUY)
+2026-05-14 21:20:46.669 INFO    trade      ORDER_RESULT broker=HFMarketsGlobal retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:46.669 WARNING trade      Leg FAILED on HFMarketsGlobal — retry 2/2 (side=BUY)
+2026-05-14 21:20:46.682 INFO    trade      ORDER_RESULT broker=HFMarketsGlobal retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:46.682 ERROR   trade      ALL LEGS FAILED — clearing hedge state
+2026-05-14 21:20:46.887 INFO    trade      ENTRY HD_SELL_A edge=163.0pt cost=55.0pt need=85.0pt cost_usd=0.5500$ — awaiting confirmations
+2026-05-14 21:20:46.905 INFO    trade      ORDER_RESULT broker=HFMarketsGlobal retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:46.905 WARNING trade      Leg FAILED on HFMarketsGlobal — retry 1/2 (side=BUY)
+2026-05-14 21:20:46.925 INFO    trade      ORDER_RESULT broker=HFMarketsGlobal retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:46.925 WARNING trade      Leg FAILED on HFMarketsGlobal — retry 2/2 (side=BUY)
+2026-05-14 21:20:46.975 INFO    trade      ORDER_RESULT broker=HFMarketsGlobal retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:46.975 ERROR   trade      ALL LEGS FAILED — clearing hedge state
+2026-05-14 21:20:47.129 INFO    trade      ENTRY HD_SELL_A edge=127.0pt cost=55.0pt need=85.0pt cost_usd=0.5500$ — awaiting confirmations
+2026-05-14 21:20:47.145 INFO    trade      ORDER_RESULT broker=HFMarketsGlobal retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:47.146 WARNING trade      Leg FAILED on HFMarketsGlobal — retry 1/2 (side=BUY)
+2026-05-14 21:20:47.155 INFO    trade      ORDER_RESULT broker=HFMarketsGlobal retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:47.155 WARNING trade      Leg FAILED on HFMarketsGlobal — retry 2/2 (side=BUY)
+2026-05-14 21:20:47.170 INFO    trade      ORDER_RESULT broker=HFMarketsGlobal retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:47.170 ERROR   trade      ALL LEGS FAILED — clearing hedge state
+2026-05-14 21:20:47.292 INFO    trade      ENTRY HD_SELL_A edge=127.0pt cost=55.0pt need=85.0pt cost_usd=0.5500$ — awaiting confirmations
+2026-05-14 21:20:47.377 INFO    trade      ORDER_RESULT broker=HFMarketsGlobal retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:47.377 WARNING trade      Leg FAILED on HFMarketsGlobal — retry 1/2 (side=BUY)
+2026-05-14 21:20:47.389 INFO    trade      ORDER_RESULT broker=FPMarketsSC retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:47.389 WARNING trade      Leg FAILED on FPMarketsSC — retry 1/2 (side=SELL)
+2026-05-14 21:20:47.392 INFO    trade      ORDER_RESULT broker=FPMarketsSC retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:47.392 WARNING trade      Leg FAILED on FPMarketsSC — retry 2/2 (side=SELL)
+2026-05-14 21:20:47.398 INFO    trade      ORDER_RESULT broker=FPMarketsSC retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:47.399 ERROR   trade      ALL LEGS FAILED — clearing hedge state
+2026-05-14 21:20:47.436 INFO    trade      ORDER_RESULT broker=FPMarketsSC retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:47.436 INFO    trade      ORDER_RESULT broker=FPMarketsSC retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:47.436 INFO    trade      ORDER_RESULT broker=FPMarketsSC retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:47.436 INFO    trade      ENTRY HD_SELL_A edge=103.0pt cost=55.0pt need=85.0pt cost_usd=0.5500$ — awaiting confirmations
+2026-05-14 21:20:47.436 INFO    trade      ORDER_RESULT broker=HFMarketsGlobal retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:47.436 WARNING trade      Leg FAILED on HFMarketsGlobal — retry 1/2 (side=BUY)
+2026-05-14 21:20:47.454 INFO    trade      ORDER_RESULT broker=HFMarketsGlobal retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:47.454 WARNING trade      Leg FAILED on HFMarketsGlobal — retry 2/2 (side=BUY)
+2026-05-14 21:20:47.454 INFO    trade      ORDER_RESULT broker=HFMarketsGlobal retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:47.454 ERROR   trade      ALL LEGS FAILED — clearing hedge state
+2026-05-14 21:20:47.454 INFO    trade      ENTRY HD_SELL_A edge=93.0pt cost=55.0pt need=85.0pt cost_usd=0.5500$ — awaiting confirmations
+2026-05-14 21:20:47.522 INFO    trade      ORDER_RESULT broker=HFMarketsGlobal retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:47.522 WARNING trade      Leg FAILED on HFMarketsGlobal — retry 1/2 (side=BUY)
+2026-05-14 21:20:47.526 INFO    trade      ORDER_RESULT broker=HFMarketsGlobal retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:47.526 WARNING trade      Leg FAILED on HFMarketsGlobal — retry 2/2 (side=BUY)
+2026-05-14 21:20:47.541 INFO    trade      ORDER_RESULT broker=HFMarketsGlobal retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:47.541 ERROR   trade      ALL LEGS FAILED — clearing hedge state
+2026-05-14 21:20:47.541 INFO    trade      ORDER_RESULT broker=HFMarketsGlobal retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:47.566 INFO    trade      ENTRY HD_SELL_A edge=88.0pt cost=55.0pt need=85.0pt cost_usd=0.5500$ — awaiting confirmations
+2026-05-14 21:20:47.638 INFO    trade      ORDER_RESULT broker=HFMarketsGlobal retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:47.638 WARNING trade      Leg FAILED on HFMarketsGlobal — retry 1/2 (side=BUY)
+2026-05-14 21:20:47.655 INFO    trade      ORDER_RESULT broker=HFMarketsGlobal retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:47.655 WARNING trade      Leg FAILED on HFMarketsGlobal — retry 2/2 (side=BUY)
+2026-05-14 21:20:47.673 INFO    trade      ORDER_RESULT broker=HFMarketsGlobal retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:47.673 ERROR   trade      ALL LEGS FAILED — clearing hedge state
+2026-05-14 21:20:48.411 INFO    trade      ORDER_RESULT broker=FPMarketsSC retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:48.411 INFO    trade      ORDER_RESULT broker=FPMarketsSC retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:48.417 INFO    trade      ORDER_RESULT broker=FPMarketsSC retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:48.418 INFO    trade      ORDER_RESULT broker=FPMarketsSC retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:48.420 INFO    trade      ORDER_RESULT broker=FPMarketsSC retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:48.445 INFO    trade      ENTRY HD_SELL_A edge=91.0pt cost=55.0pt need=85.0pt cost_usd=0.5500$ — awaiting confirmations
+2026-05-14 21:20:48.457 INFO    trade      ORDER_RESULT broker=HFMarketsGlobal retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:48.458 WARNING trade      Leg FAILED on HFMarketsGlobal — retry 1/2 (side=BUY)
+2026-05-14 21:20:48.484 INFO    trade      ORDER_RESULT broker=HFMarketsGlobal retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:48.484 WARNING trade      Leg FAILED on HFMarketsGlobal — retry 2/2 (side=BUY)
+2026-05-14 21:20:48.502 INFO    trade      ORDER_RESULT broker=HFMarketsGlobal retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:48.502 ERROR   trade      ALL LEGS FAILED — clearing hedge state
+2026-05-14 21:20:48.555 INFO    trade      ENTRY HD_SELL_A edge=92.0pt cost=55.0pt need=85.0pt cost_usd=0.5500$ — awaiting confirmations
+2026-05-14 21:20:48.566 INFO    trade      ORDER_RESULT broker=HFMarketsGlobal retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:48.566 WARNING trade      Leg FAILED on HFMarketsGlobal — retry 1/2 (side=BUY)
+2026-05-14 21:20:48.622 INFO    trade      ORDER_RESULT broker=HFMarketsGlobal retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:48.622 WARNING trade      Leg FAILED on HFMarketsGlobal — retry 2/2 (side=BUY)
+2026-05-14 21:20:48.651 INFO    trade      ORDER_RESULT broker=HFMarketsGlobal retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:48.651 ERROR   trade      ALL LEGS FAILED — clearing hedge state
+2026-05-14 21:20:48.680 INFO    trade      ENTRY HD_SELL_A edge=101.0pt cost=55.0pt need=85.0pt cost_usd=0.5500$ — awaiting confirmations
+2026-05-14 21:20:48.704 INFO    trade      ORDER_RESULT broker=HFMarketsGlobal retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:48.704 WARNING trade      Leg FAILED on HFMarketsGlobal — retry 1/2 (side=BUY)
+2026-05-14 21:20:48.748 INFO    trade      ORDER_RESULT broker=HFMarketsGlobal retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:48.748 WARNING trade      Leg FAILED on HFMarketsGlobal — retry 2/2 (side=BUY)
+2026-05-14 21:20:48.762 INFO    trade      ORDER_RESULT broker=HFMarketsGlobal retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:48.762 ERROR   trade      ALL LEGS FAILED — clearing hedge state
+2026-05-14 21:20:49.010 INFO    trade      ENTRY HD_SELL_A edge=104.0pt cost=55.0pt need=85.0pt cost_usd=0.5500$ — awaiting confirmations
+2026-05-14 21:20:49.103 INFO    trade      ORDER_RESULT broker=HFMarketsGlobal retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:49.103 WARNING trade      Leg FAILED on HFMarketsGlobal — retry 1/2 (side=BUY)
+2026-05-14 21:20:49.250 INFO    trade      ORDER_RESULT broker=HFMarketsGlobal retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:49.250 WARNING trade      Leg FAILED on HFMarketsGlobal — retry 2/2 (side=BUY)
+2026-05-14 21:20:49.277 INFO    trade      ORDER_RESULT broker=HFMarketsGlobal retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:49.277 ERROR   trade      ALL LEGS FAILED — clearing hedge state
+2026-05-14 21:20:49.572 INFO    trade      ORDER_RESULT broker=FPMarketsSC retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:49.590 INFO    trade      ORDER_RESULT broker=FPMarketsSC retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:49.591 INFO    trade      ORDER_RESULT broker=FPMarketsSC retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:49.593 INFO    trade      ORDER_RESULT broker=FPMarketsSC retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:53.386 INFO    trade      SIGNAL VALID_BUY gap=+77 min=48 lat=0ms fast=FPMarketsSC slow=HFMarketsGlobal
+2026-05-14 21:20:53.387 INFO    trade      ENTRY HD_SELL_A edge=101.0pt cost=55.0pt need=85.0pt cost_usd=0.5500$ — awaiting confirmations
+2026-05-14 21:20:53.509 INFO    trade      ORDER_RESULT broker=HFMarketsGlobal retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:53.509 WARNING trade      Leg FAILED on HFMarketsGlobal — retry 1/2 (side=BUY)
+2026-05-14 21:20:53.515 INFO    trade      ORDER_RESULT broker=HFMarketsGlobal retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:53.515 WARNING trade      Leg FAILED on HFMarketsGlobal — retry 2/2 (side=BUY)
+2026-05-14 21:20:53.530 INFO    trade      ORDER_RESULT broker=HFMarketsGlobal retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:53.530 ERROR   trade      ALL LEGS FAILED — clearing hedge state
+2026-05-14 21:20:53.564 INFO    trade      ENTRY HD_SELL_A edge=91.0pt cost=55.0pt need=85.0pt cost_usd=0.5500$ — awaiting confirmations
+2026-05-14 21:20:53.615 INFO    trade      ORDER_RESULT broker=HFMarketsGlobal retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:53.615 WARNING trade      Leg FAILED on HFMarketsGlobal — retry 1/2 (side=BUY)
+2026-05-14 21:20:53.636 INFO    trade      ORDER_RESULT broker=HFMarketsGlobal retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:53.647 WARNING trade      Leg FAILED on HFMarketsGlobal — retry 2/2 (side=BUY)
+2026-05-14 21:20:53.783 INFO    trade      ORDER_RESULT broker=HFMarketsGlobal retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:53.785 ERROR   trade      ALL LEGS FAILED — clearing hedge state
+2026-05-14 21:20:53.928 INFO    trade      ENTRY HD_SELL_A edge=94.0pt cost=55.0pt need=85.0pt cost_usd=0.5500$ — awaiting confirmations
+2026-05-14 21:20:54.062 INFO    trade      ORDER_RESULT broker=HFMarketsGlobal retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:54.062 WARNING trade      Leg FAILED on HFMarketsGlobal — retry 1/2 (side=BUY)
+2026-05-14 21:20:54.062 INFO    trade      ORDER_RESULT broker=FPMarketsSC retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:54.062 WARNING trade      Leg FAILED on FPMarketsSC — retry 1/2 (side=SELL)
+2026-05-14 21:20:54.076 INFO    trade      ORDER_RESULT broker=FPMarketsSC retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:54.076 WARNING trade      Leg FAILED on FPMarketsSC — retry 2/2 (side=SELL)
+2026-05-14 21:20:54.076 INFO    trade      ORDER_RESULT broker=FPMarketsSC retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:54.076 ERROR   trade      ALL LEGS FAILED — clearing hedge state
+2026-05-14 21:20:54.140 INFO    trade      ORDER_RESULT broker=HFMarketsGlobal retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:55.352 INFO    trade      ORDER_RESULT broker=FPMarketsSC retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:55.352 INFO    trade      ORDER_RESULT broker=FPMarketsSC retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:56.322 INFO    trade      ENTRY HD_SELL_A edge=100.0pt cost=55.0pt need=85.0pt cost_usd=0.5500$ — awaiting confirmations
+2026-05-14 21:20:56.369 INFO    trade      ORDER_RESULT broker=FPMarketsSC retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:56.369 WARNING trade      Leg FAILED on FPMarketsSC — retry 1/2 (side=SELL)
+2026-05-14 21:20:56.378 INFO    trade      ORDER_RESULT broker=HFMarketsGlobal retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:56.378 WARNING trade      Leg FAILED on HFMarketsGlobal — retry 1/2 (side=BUY)
+2026-05-14 21:20:56.408 INFO    trade      ORDER_RESULT broker=FPMarketsSC retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:56.410 WARNING trade      Leg FAILED on FPMarketsSC — retry 2/2 (side=SELL)
+2026-05-14 21:20:56.417 INFO    trade      ORDER_RESULT broker=HFMarketsGlobal retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:56.417 WARNING trade      Leg FAILED on HFMarketsGlobal — retry 2/2 (side=BUY)
+2026-05-14 21:20:56.433 INFO    trade      ORDER_RESULT broker=FPMarketsSC retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:20:56.433 ERROR   trade      ALL LEGS FAILED — clearing hedge state
+2026-05-14 21:20:56.443 INFO    trade      ORDER_RESULT broker=HFMarketsGlobal retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 21:21:15.776 INFO    trade      SIGNAL VALID_SELL gap=+58 min=48 lat=0ms fast=FPMarketsSC slow=HFMarketsGlobal
+2026-05-14 21:21:29.867 INFO    trade      SIGNAL VALID_BUY gap=+49 min=45 lat=0ms fast=FPMarketsSC slow=HFMarketsGlobal
+2026-05-14 21:38:18.229 INFO    trade      SIGNAL VALID_SELL gap=+67 min=48 lat=0ms fast=FPMarketsSC slow=HFMarketsGlobal
+2026-05-14 21:43:41.755 INFO    trade      SIGNAL VALID_BUY gap=+63 min=45 lat=151ms fast=HFMarketsGlobal slow=FPMarketsSC
+2026-05-14 21:43:47.088 INFO    trade      SIGNAL VALID_BUY gap=+53 min=48 lat=151ms fast=HFMarketsGlobal slow=FPMarketsSC
+2026-05-14 21:44:01.114 INFO    trade      SIGNAL VALID_SELL gap=+49 min=48 lat=151ms fast=HFMarketsGlobal slow=FPMarketsSC
+2026-05-14 21:44:25.088 INFO    trade      SIGNAL VALID_SELL gap=+46 min=45 lat=151ms fast=HFMarketsGlobal slow=FPMarketsSC
+2026-05-14 21:45:34.715 INFO    trade      SIGNAL VALID_BUY gap=+51 min=48 lat=151ms fast=HFMarketsGlobal slow=FPMarketsSC
+2026-05-14 21:47:47.848 INFO    trade      SIGNAL VALID_SELL gap=+60 min=48 lat=151ms fast=HFMarketsGlobal slow=FPMarketsSC
+2026-05-14 21:49:34.946 INFO    trade      SIGNAL VALID_SELL gap=+48 min=48 lat=149ms fast=HFMarketsGlobal slow=FPMarketsSC
+2026-05-14 21:49:35.231 INFO    trade      SIGNAL VALID_BUY gap=+51 min=48 lat=149ms fast=HFMarketsGlobal slow=FPMarketsSC
+2026-05-14 21:50:46.651 INFO    trade      SIGNAL VALID_SELL gap=+49 min=48 lat=149ms fast=HFMarketsGlobal slow=FPMarketsSC
+2026-05-14 21:51:26.105 INFO    trade      SIGNAL VALID_SELL gap=+74 min=48 lat=149ms fast=HFMarketsGlobal slow=FPMarketsSC
+2026-05-14 21:51:36.088 INFO    trade      SIGNAL VALID_BUY gap=+60 min=48 lat=149ms fast=HFMarketsGlobal slow=FPMarketsSC
+2026-05-14 21:51:50.288 INFO    trade      SIGNAL VALID_BUY gap=+58 min=48 lat=149ms fast=HFMarketsGlobal slow=FPMarketsSC
+2026-05-14 21:55:12.525 INFO    trade      SIGNAL VALID_BUY gap=+68 min=48 lat=161ms fast=HFMarketsGlobal slow=FPMarketsSC
+2026-05-14 21:58:40.913 INFO    trade      SIGNAL VALID_BUY gap=+54 min=48 lat=80ms fast=HFMarketsGlobal slow=FPMarketsSC
+2026-05-14 21:59:19.883 INFO    trade      SIGNAL VALID_BUY gap=+67 min=48 lat=80ms fast=HFMarketsGlobal slow=FPMarketsSC
+2026-05-14 22:00:29.353 INFO    trade      SIGNAL VALID_BUY gap=+62 min=48 lat=80ms fast=HFMarketsGlobal slow=FPMarketsSC
+2026-05-14 22:02:10.588 INFO    trade      SIGNAL VALID_BUY gap=+68 min=48 lat=80ms fast=HFMarketsGlobal slow=FPMarketsSC
+2026-05-14 22:03:30.036 INFO    trade      SIGNAL VALID_BUY gap=+56 min=48 lat=80ms fast=HFMarketsGlobal slow=FPMarketsSC
+2026-05-14 22:04:12.700 INFO    trade      SIGNAL VALID_BUY gap=+55 min=48 lat=23ms fast=FPMarketsSC slow=HFMarketsGlobal
+2026-05-14 22:05:17.524 INFO    trade      SIGNAL VALID_SELL gap=+56 min=48 lat=23ms fast=FPMarketsSC slow=HFMarketsGlobal
+2026-05-14 22:06:20.877 INFO    trade      SIGNAL VALID_SELL gap=+60 min=48 lat=23ms fast=FPMarketsSC slow=HFMarketsGlobal
+2026-05-14 22:06:21.138 INFO    trade      ENTRY HD_SELL_B edge=85.0pt cost=55.0pt need=85.0pt cost_usd=0.5500$ — awaiting confirmations
+2026-05-14 22:06:21.169 INFO    trade      ORDER_RESULT broker=HFMarketsGlobal retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 22:06:21.169 WARNING trade      Leg FAILED on HFMarketsGlobal — retry 1/1 (side=SELL)
+2026-05-14 22:06:21.179 INFO    trade      ORDER_RESULT broker=HFMarketsGlobal retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 22:06:21.180 ERROR   trade      ALL LEGS FAILED — clearing hedge state (broker=HFMarketsGlobal)
+2026-05-14 22:06:21.815 INFO    trade      ORDER_RESULT broker=FPMarketsSC retcode=10009 ticket=#223829667 fill=0.00000 FAILED
+2026-05-14 22:06:21.870 INFO    trade      ORDER_RESULT broker=FPMarketsSC retcode=-1 ticket=#0 fill=0.00000 FAILED
+2026-05-14 22:06:49.129 INFO    trade      SIGNAL VALID_SELL gap=+72 min=48 lat=23ms fast=FPMarketsSC slow=HFMarketsGlobal
+2026-05-14 22:15:12.792 INFO    trade      Broker FPMarketsSC confirmed connected
+2026-05-14 22:15:13.223 INFO    trade      Broker HFMarketsGlobal confirmed connected
+2026-05-14 22:15:13.849 INFO    trade      SIGNAL VALID_BUY gap=+54 min=48 lat=0ms fast=FPMarketsSC slow=HFMarketsGlobal
+2026-05-14 22:15:39.640 INFO    trade      SIGNAL VALID_SELL gap=+64 min=48 lat=0ms fast=FPMarketsSC slow=HFMarketsGlobal
+2026-05-14 22:44:31.063 INFO    trade      Broker HFMarketsGlobal confirmed connected
+2026-05-14 22:44:31.148 INFO    trade      Broker FPMarketsSC confirmed connected
+2026-05-14 22:44:44.783 INFO    trade      SIGNAL VALID_SELL gap=+67 min=48 lat=0ms fast=FPMarketsSC slow=HFMarketsGlobal
+2026-05-14 22:44:59.953 INFO    trade      SIGNAL VALID_BUY gap=+51 min=48 lat=0ms fast=FPMarketsSC slow=HFMarketsGlobal
+2026-05-14 22:45:06.427 INFO    trade      ENTRY HD_SELL_B edge=110.0pt cost=55.0pt need=85.0pt cost_usd=0.5500$ — sending to both brokers
+2026-05-14 22:45:06.709 INFO    trade      ENTRY HD_SELL_B edge=110.0pt cost=55.0pt need=85.0pt cost_usd=0.5500$ — awaiting confirmations
+2026-05-14 22:45:06.709 INFO    trade      SIGNAL VALID_SELL gap=+110 min=48 lat=0ms fast=FPMarketsSC slow=HFMarketsGlobal
+2026-05-14 22:45:06.749 INFO    trade      SIGNAL VALID_SELL gap=+183 min=48 lat=0ms fast=FPMarketsSC slow=HFMarketsGlobal
+2026-05-14 22:45:09.710 INFO    trade      Broker FPMarketsSC confirmed connected
+2026-05-14 22:45:10.214 INFO    trade      Broker HFMarketsGlobal confirmed connected
+2026-05-14 22:45:12.488 INFO    trade      SIGNAL VALID_SELL gap=+65 min=48 lat=0ms fast=FPMarketsSC slow=HFMarketsGlobal
+2026-05-14 22:45:34.515 INFO    trade      SIGNAL VALID_BUY gap=+72 min=48 lat=0ms fast=FPMarketsSC slow=HFMarketsGlobal
+2026-05-14 22:45:53.642 INFO    trade      SIGNAL VALID_BUY gap=+48 min=48 lat=0ms fast=FPMarketsSC slow=HFMarketsGlobal
+2026-05-14 22:45:55.357 INFO    trade      SIGNAL VALID_SELL gap=+105 min=48 lat=0ms fast=FPMarketsSC slow=HFMarketsGlobal
+2026-05-14 22:46:01.818 INFO    trade      SIGNAL VALID_BUY gap=+48 min=48 lat=0ms fast=FPMarketsSC slow=HFMarketsGlobal
+2026-05-14 22:46:09.313 INFO    trade      SIGNAL VALID_BUY gap=+57 min=48 lat=0ms fast=FPMarketsSC slow=HFMarketsGlobal
+2026-05-14 22:46:14.346 INFO    trade      SIGNAL VALID_SELL gap=+59 min=48 lat=0ms fast=FPMarketsSC slow=HFMarketsGlobal
+2026-05-14 22:46:14.385 INFO    trade      SIGNAL VALID_SELL gap=+90 min=48 lat=0ms fast=FPMarketsSC slow=HFMarketsGlobal
+2026-05-14 22:46:17.411 INFO    trade      SIGNAL VALID_BUY gap=+48 min=48 lat=0ms fast=FPMarketsSC slow=HFMarketsGlobal
+2026-05-14 22:46:27.031 INFO    trade      SIGNAL VALID_BUY gap=+120 min=48 lat=0ms fast=FPMarketsSC slow=HFMarketsGlobal
+2026-05-14 22:46:33.092 INFO    trade      SIGNAL VALID_BUY gap=+53 min=48 lat=0ms fast=FPMarketsSC slow=HFMarketsGlobal
+2026-05-14 22:46:39.706 INFO    trade      SIGNAL VALID_BUY gap=+67 min=48 lat=0ms fast=FPMarketsSC slow=HFMarketsGlobal
+2026-05-14 22:46:41.334 INFO    trade      SIGNAL VALID_SELL gap=+72 min=48 lat=0ms fast=FPMarketsSC slow=HFMarketsGlobal
+2026-05-14 22:47:09.658 INFO    trade      SIGNAL VALID_BUY gap=+130 min=48 lat=0ms fast=FPMarketsSC slow=HFMarketsGlobal
+2026-05-14 22:47:10.706 INFO    trade      SIGNAL VALID_SELL gap=+48 min=45 lat=0ms fast=FPMarketsSC slow=HFMarketsGlobal
+2026-05-14 22:47:17.438 INFO    trade      SIGNAL VALID_BUY gap=+50 min=45 lat=0ms fast=FPMarketsSC slow=HFMarketsGlobal
+2026-05-14 22:47:25.943 INFO    trade      SIGNAL VALID_BUY gap=+53 min=48 lat=0ms fast=FPMarketsSC slow=HFMarketsGlobal
+2026-05-14 22:47:28.426 INFO    trade      SIGNAL VALID_SELL gap=+66 min=48 lat=0ms fast=FPMarketsSC slow=HFMarketsGlobal
+2026-05-14 22:47:43.773 INFO    trade      SIGNAL VALID_SELL gap=+54 min=47 lat=0ms fast=FPMarketsSC slow=HFMarketsGlobal
+2026-05-14 22:47:58.160 INFO    trade      SIGNAL VALID_BUY gap=+73 min=48 lat=0ms fast=FPMarketsSC slow=HFMarketsGlobal
+2026-05-14 22:47:58.539 INFO    trade      SIGNAL VALID_BUY gap=+116 min=48 lat=0ms fast=FPMarketsSC slow=HFMarketsGlobal
+2026-05-14 22:48:06.935 INFO    trade      SIGNAL VALID_BUY gap=+66 min=48 lat=0ms fast=FPMarketsSC slow=HFMarketsGlobal
+2026-05-14 22:48:18.635 INFO    trade      SIGNAL VALID_BUY gap=+52 min=48 lat=0ms fast=FPMarketsSC slow=HFMarketsGlobal
+2026-05-14 22:48:19.013 INFO    trade      SIGNAL VALID_SELL gap=+51 min=48 lat=0ms fast=FPMarketsSC slow=HFMarketsGlobal
+2026-05-14 22:48:32.442 INFO    trade      SIGNAL VALID_BUY gap=+65 min=48 lat=0ms fast=FPMarketsSC slow=HFMarketsGlobal
+2026-05-14 22:48:38.379 INFO    trade      SIGNAL VALID_SELL gap=+55 min=48 lat=0ms fast=FPMarketsSC slow=HFMarketsGlobal
+2026-05-14 22:48:42.075 INFO    trade      SIGNAL VALID_BUY gap=+66 min=48 lat=0ms fast=FPMarketsSC slow=HFMarketsGlobal
+2026-05-14 22:49:00.279 INFO    trade      SIGNAL VALID_SELL gap=+50 min=48 lat=0ms fast=FPMarketsSC slow=HFMarketsGlobal
+2026-05-14 22:49:07.580 INFO    trade      SIGNAL VALID_SELL gap=+100 min=48 lat=0ms fast=FPMarketsSC slow=HFMarketsGlobal
+2026-05-14 22:49:19.969 INFO    trade      SIGNAL VALID_SELL gap=+48 min=47 lat=0ms fast=FPMarketsSC slow=HFMarketsGlobal
+2026-05-14 22:49:21.501 INFO    trade      SIGNAL VALID_SELL gap=+73 min=48 lat=0ms fast=FPMarketsSC slow=HFMarketsGlobal
+2026-05-14 22:49:32.692 INFO    trade      SIGNAL VALID_BUY gap=+74 min=48 lat=8ms fast=HFMarketsGlobal slow=FPMarketsSC
+2026-05-14 22:49:37.896 INFO    trade      SIGNAL VALID_BUY gap=+68 min=45 lat=8ms fast=HFMarketsGlobal slow=FPMarketsSC
+2026-05-14 22:49:37.945 INFO    trade      SIGNAL VALID_BUY gap=+115 min=45 lat=8ms fast=HFMarketsGlobal slow=FPMarketsSC
+2026-05-14 22:49:53.771 INFO    trade      SIGNAL VALID_SELL gap=+52 min=48 lat=8ms fast=HFMarketsGlobal slow=FPMarketsSC
+2026-05-14 22:50:01.025 INFO    trade      SIGNAL VALID_BUY gap=+74 min=48 lat=8ms fast=HFMarketsGlobal slow=FPMarketsSC
+2026-05-14 22:50:02.193 INFO    trade      SIGNAL VALID_BUY gap=+128 min=48 lat=8ms fast=HFMarketsGlobal slow=FPMarketsSC
+2026-05-14 22:50:02.193 INFO    trade      SIGNAL VALID_BUY gap=+205 min=48 lat=8ms fast=HFMarketsGlobal slow=FPMarketsSC
+2026-05-14 22:50:10.372 INFO    trade      SIGNAL VALID_SELL gap=+62 min=48 lat=8ms fast=HFMarketsGlobal slow=FPMarketsSC
+2026-05-14 22:50:30.921 INFO    trade      SIGNAL VALID_SELL gap=+57 min=48 lat=8ms fast=HFMarketsGlobal slow=FPMarketsSC
+2026-05-14 22:50:40.891 INFO    trade      SIGNAL VALID_SELL gap=+58 min=48 lat=8ms fast=HFMarketsGlobal slow=FPMarketsSC
+2026-05-14 22:50:58.960 INFO    trade      SIGNAL VALID_SELL gap=+69 min=48 lat=8ms fast=HFMarketsGlobal slow=FPMarketsSC
+2026-05-14 22:51:07.317 INFO    trade      SIGNAL VALID_SELL gap=+49 min=48 lat=8ms fast=HFMarketsGlobal slow=FPMarketsSC
+2026-05-14 22:51:47.637 INFO    trade      SIGNAL VALID_SELL gap=+59 min=48 lat=8ms fast=HFMarketsGlobal slow=FPMarketsSC
+2026-05-14 22:51:58.685 INFO    trade      SIGNAL VALID_SELL gap=+61 min=48 lat=8ms fast=HFMarketsGlobal slow=FPMarketsSC
+2026-05-14 22:52:19.458 INFO    trade      SIGNAL VALID_SELL gap=+61 min=48 lat=8ms fast=HFMarketsGlobal slow=FPMarketsSC
+2026-05-14 22:52:29.456 INFO    trade      SIGNAL VALID_SELL gap=+52 min=48 lat=8ms fast=HFMarketsGlobal slow=FPMarketsSC
+2026-05-14 22:52:41.087 INFO    trade      SIGNAL VALID_SELL gap=+64 min=48 lat=8ms fast=HFMarketsGlobal slow=FPMarketsSC
+2026-05-14 22:52:59.722 INFO    trade      SIGNAL VALID_BUY gap=+67 min=48 lat=8ms fast=HFMarketsGlobal slow=FPMarketsSC
+2026-05-14 22:53:30.760 INFO    trade      SIGNAL VALID_SELL gap=+60 min=48 lat=8ms fast=HFMarketsGlobal slow=FPMarketsSC
+2026-05-14 22:54:25.157 INFO    trade      Broker FPMarketsSC confirmed connected
+2026-05-14 22:54:25.239 INFO    trade      Broker HFMarketsGlobal confirmed connected
+2026-05-14 22:54:45.821 INFO    trade      SIGNAL VALID_SELL gap=+50 min=48 lat=0ms fast=FPMarketsSC slow=HFMarketsGlobal
+2026-05-14 22:55:15.844 INFO    trade      SIGNAL VALID_BUY gap=+65 min=48 lat=0ms fast=FPMarketsSC slow=HFMarketsGlobal
+2026-05-14 22:55:27.775 INFO    trade      SIGNAL VALID_BUY gap=+57 min=48 lat=0ms fast=FPMarketsSC slow=HFMarketsGlobal
+2026-05-14 22:56:02.271 INFO    trade      SIGNAL VALID_BUY gap=+58 min=48 lat=0ms fast=FPMarketsSC slow=HFMarketsGlobal
+2026-05-14 22:56:29.031 INFO    trade      SIGNAL VALID_BUY gap=+52 min=48 lat=0ms fast=FPMarketsSC slow=HFMarketsGlobal
+2026-05-14 22:56:43.998 INFO    trade      SIGNAL VALID_BUY gap=+53 min=48 lat=0ms fast=FPMarketsSC slow=HFMarketsGlobal
+2026-05-14 22:57:38.171 INFO    trade      SIGNAL VALID_BUY gap=+66 min=48 lat=0ms fast=FPMarketsSC slow=HFMarketsGlobal
+2026-05-14 22:57:57.677 INFO    trade      SIGNAL VALID_BUY gap=+57 min=48 lat=0ms fast=FPMarketsSC slow=HFMarketsGlobal
+2026-05-14 22:58:29.769 INFO    trade      SIGNAL VALID_BUY gap=+52 min=48 lat=0ms fast=FPMarketsSC slow=HFMarketsGlobal
+2026-05-14 22:58:57.804 INFO    trade      SIGNAL VALID_BUY gap=+47 min=45 lat=0ms fast=FPMarketsSC slow=HFMarketsGlobal
+2026-05-14 22:58:57.906 INFO    trade      SIGNAL VALID_BUY gap=+75 min=48 lat=0ms fast=FPMarketsSC slow=HFMarketsGlobal
+2026-05-14 22:59:08.977 INFO    trade      SIGNAL VALID_BUY gap=+50 min=48 lat=0ms fast=FPMarketsSC slow=HFMarketsGlobal
+2026-05-14 22:59:56.079 INFO    trade      SIGNAL VALID_SELL gap=+50 min=48 lat=41ms fast=FPMarketsSC slow=HFMarketsGlobal
+2026-05-14 22:59:57.695 INFO    trade      SIGNAL VALID_BUY gap=+70 min=45 lat=41ms fast=FPMarketsSC slow=HFMarketsGlobal
+2026-05-14 22:59:57.727 INFO    trade      ENTRY HD_SELL_A edge=89.0pt cost=55.0pt need=85.0pt cost_usd=0.5500$ — sending to both brokers
+2026-05-14 22:59:57.727 INFO    trade      ENTRY HD_SELL_A edge=89.0pt cost=55.0pt need=85.0pt cost_usd=0.5500$ — awaiting confirmations
+2026-05-14 22:59:58.805 INFO    trade      Broker HFMarketsGlobal confirmed connected
+2026-05-14 22:59:58.963 INFO    trade      SIGNAL VALID_SELL gap=+125 min=48 lat=41ms fast=FPMarketsSC slow=HFMarketsGlobal
+2026-05-14 22:59:59.310 INFO    trade      Broker FPMarketsSC confirmed connected
+2026-05-14 23:00:04.033 INFO    trade      SIGNAL VALID_SELL gap=+82 min=48 lat=41ms fast=FPMarketsSC slow=HFMarketsGlobal
+2026-05-14 23:00:39.720 INFO    trade      SIGNAL VALID_BUY gap=+76 min=48 lat=41ms fast=FPMarketsSC slow=HFMarketsGlobal
+2026-05-14 23:00:47.261 INFO    trade      SIGNAL VALID_BUY gap=+60 min=48 lat=41ms fast=FPMarketsSC slow=HFMarketsGlobal
+2026-05-14 23:00:47.288 INFO    trade      SIGNAL VALID_BUY gap=+114 min=48 lat=41ms fast=FPMarketsSC slow=HFMarketsGlobal
+2026-05-14 23:01:00.597 INFO    trade      SIGNAL VALID_SELL gap=+56 min=48 lat=41ms fast=FPMarketsSC slow=HFMarketsGlobal
+2026-05-14 23:01:07.148 INFO    trade      SIGNAL VALID_BUY gap=+82 min=48 lat=41ms fast=FPMarketsSC slow=HFMarketsGlobal
+2026-05-14 23:01:25.198 INFO    trade      SIGNAL VALID_BUY gap=+51 min=48 lat=41ms fast=FPMarketsSC slow=HFMarketsGlobal
+2026-05-14 23:01:35.459 INFO    trade      SIGNAL VALID_SELL gap=+70 min=48 lat=41ms fast=FPMarketsSC slow=HFMarketsGlobal
+2026-05-14 23:01:57.025 INFO    trade      SIGNAL VALID_SELL gap=+68 min=48 lat=41ms fast=FPMarketsSC slow=HFMarketsGlobal
+2026-05-14 23:01:59.341 INFO    trade      SIGNAL VALID_BUY gap=+58 min=48 lat=41ms fast=FPMarketsSC slow=HFMarketsGlobal
+2026-05-14 23:02:27.134 INFO    trade      SIGNAL VALID_BUY gap=+59 min=48 lat=41ms fast=FPMarketsSC slow=HFMarketsGlobal
+2026-05-14 23:02:35.819 INFO    trade      SIGNAL VALID_SELL gap=+96 min=48 lat=41ms fast=FPMarketsSC slow=HFMarketsGlobal
+2026-05-14 23:02:39.083 INFO    trade      SIGNAL VALID_BUY gap=+55 min=48 lat=41ms fast=FPMarketsSC slow=HFMarketsGlobal
+2026-05-14 23:02:43.292 INFO    trade      SIGNAL VALID_BUY gap=+113 min=48 lat=41ms fast=FPMarketsSC slow=HFMarketsGlobal
+2026-05-14 23:03:01.183 INFO    trade      SIGNAL VALID_SELL gap=+53 min=48 lat=41ms fast=FPMarketsSC slow=HFMarketsGlobal
+2026-05-14 23:03:06.779 INFO    trade      SIGNAL VALID_SELL gap=+73 min=48 lat=41ms fast=FPMarketsSC slow=HFMarketsGlobal
+2026-05-14 23:03:17.642 INFO    trade      SIGNAL VALID_SELL gap=+49 min=48 lat=41ms fast=FPMarketsSC slow=HFMarketsGlobal
+2026-05-14 23:03:41.161 INFO    trade      SIGNAL VALID_BUY gap=+55 min=48 lat=41ms fast=FPMarketsSC slow=HFMarketsGlobal
+2026-05-14 23:04:20.036 INFO    trade      SIGNAL VALID_SELL gap=+68 min=48 lat=41ms fast=FPMarketsSC slow=HFMarketsGlobal
+2026-05-14 23:04:29.257 INFO    trade      SIGNAL VALID_SELL gap=+61 min=48 lat=24ms fast=FPMarketsSC slow=HFMarketsGlobal
+2026-05-14 23:04:32.345 INFO    trade      SIGNAL VALID_BUY gap=+50 min=45 lat=24ms fast=FPMarketsSC slow=HFMarketsGlobal
+2026-05-14 23:05:04.258 INFO    trade      SIGNAL VALID_BUY gap=+70 min=48 lat=24ms fast=FPMarketsSC slow=HFMarketsGlobal
+2026-05-14 23:05:55.837 INFO    trade      SIGNAL VALID_SELL gap=+52 min=48 lat=24ms fast=FPMarketsSC slow=HFMarketsGlobal
+2026-05-14 23:06:03.854 INFO    trade      SIGNAL VALID_SELL gap=+52 min=48 lat=24ms fast=FPMarketsSC slow=HFMarketsGlobal
+2026-05-14 23:06:03.995 INFO    trade      SIGNAL VALID_SELL gap=+78 min=48 lat=24ms fast=FPMarketsSC slow=HFMarketsGlobal
+2026-05-14 23:06:41.882 INFO    trade      SIGNAL VALID_SELL gap=+56 min=48 lat=24ms fast=FPMarketsSC slow=HFMarketsGlobal
+2026-05-14 23:07:11.904 INFO    trade      SIGNAL VALID_BUY gap=+58 min=45 lat=24ms fast=FPMarketsSC slow=HFMarketsGlobal
+2026-05-14 23:07:12.062 INFO    trade      SIGNAL VALID_BUY gap=+97 min=48 lat=24ms fast=FPMarketsSC slow=HFMarketsGlobal
+2026-05-14 23:07:26.057 INFO    trade      SIGNAL VALID_SELL gap=+57 min=48 lat=24ms fast=FPMarketsSC slow=HFMarketsGlobal
+2026-05-14 23:12:44.336 INFO    trade      Broker HFMarketsGlobal confirmed connected
+2026-05-14 23:12:44.474 INFO    trade      Broker FPMarketsSC confirmed connected
+2026-05-14 23:12:51.645 INFO    trade      ENTRY HD_SELL_A edge=91.0pt cost=55.0pt need=85.0pt cost_usd=0.5500$ — sending to both brokers
+2026-05-14 23:12:51.645 INFO    trade      ENTRY HD_SELL_A edge=91.0pt cost=55.0pt need=85.0pt cost_usd=0.5500$ — awaiting confirmations
+2026-05-14 23:12:51.645 INFO    trade      SIGNAL VALID_BUY gap=+91 min=48 lat=0ms fast=FPMarketsSC slow=HFMarketsGlobal
+2026-05-14 23:12:52.958 INFO    trade      Broker HFMarketsGlobal confirmed connected
+2026-05-14 23:12:52.958 INFO    trade      SIGNAL VALID_SELL gap=+50 min=48 lat=0ms fast=FPMarketsSC slow=HFMarketsGlobal
+2026-05-14 23:12:53.013 INFO    trade      Broker FPMarketsSC confirmed connected
+2026-05-14 23:13:02.062 INFO    trade      SIGNAL VALID_BUY gap=+51 min=48 lat=0ms fast=FPMarketsSC slow=HFMarketsGlobal
+2026-05-14 23:13:02.397 INFO    trade      SIGNAL VALID_BUY gap=+107 min=48 lat=0ms fast=FPMarketsSC slow=HFMarketsGlobal
+2026-05-14 23:13:20.698 INFO    trade      SIGNAL VALID_BUY gap=+61 min=48 lat=0ms fast=FPMarketsSC slow=HFMarketsGlobal
+2026-05-14 23:13:32.305 INFO    trade      SIGNAL VALID_SELL gap=+48 min=48 lat=0ms fast=FPMarketsSC slow=HFMarketsGlobal
+2026-05-14 23:14:11.833 INFO    trade      SIGNAL VALID_SELL gap=+72 min=48 lat=0ms fast=FPMarketsSC slow=HFMarketsGlobal
+2026-05-14 23:14:22.702 INFO    trade      SIGNAL VALID_BUY gap=+55 min=48 lat=0ms fast=FPMarketsSC slow=HFMarketsGlobal
+2026-05-14 23:15:32.225 INFO    trade      SIGNAL VALID_SELL gap=+60 min=48 lat=0ms fast=FPMarketsSC slow=HFMarketsGlobal
+2026-05-14 23:15:59.443 INFO    trade      SIGNAL VALID_BUY gap=+54 min=48 lat=0ms fast=FPMarketsSC slow=HFMarketsGlobal
+2026-05-14 23:16:09.422 INFO    trade      SIGNAL VALID_SELL gap=+53 min=47 lat=0ms fast=FPMarketsSC slow=HFMarketsGlobal
+2026-05-14 23:16:34.721 INFO    trade      SIGNAL VALID_BUY gap=+45 min=45 lat=0ms fast=FPMarketsSC slow=HFMarketsGlobal
+2026-05-14 23:16:34.781 INFO    trade      SIGNAL VALID_BUY gap=+88 min=48 lat=0ms fast=FPMarketsSC slow=HFMarketsGlobal
+2026-05-14 23:17:05.092 INFO    trade      SIGNAL VALID_BUY gap=+54 min=48 lat=0ms fast=FPMarketsSC slow=HFMarketsGlobal
+2026-05-14 23:17:19.509 INFO    trade      SIGNAL VALID_BUY gap=+77 min=48 lat=0ms fast=FPMarketsSC slow=HFMarketsGlobal
+2026-05-14 23:17:44.729 INFO    trade      SIGNAL VALID_BUY gap=+56 min=48 lat=13ms fast=HFMarketsGlobal slow=FPMarketsSC
+2026-05-14 23:17:59.076 INFO    trade      SIGNAL VALID_BUY gap=+51 min=48 lat=13ms fast=HFMarketsGlobal slow=FPMarketsSC
+2026-05-14 23:18:08.148 INFO    trade      SIGNAL VALID_BUY gap=+53 min=48 lat=13ms fast=HFMarketsGlobal slow=FPMarketsSC
+2026-05-14 23:18:19.796 INFO    trade      SIGNAL VALID_BUY gap=+56 min=48 lat=13ms fast=HFMarketsGlobal slow=FPMarketsSC
